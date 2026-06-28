@@ -1,0 +1,28 @@
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# wrangler
+.wrangler/
+node_modules/
+
+# preview / temp
+_check_*.jpg
+_preview_*.jpg
+_final_*.jpg
+
+# editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# build artifacts (none right now, mas previne futuro)
+dist/
+build/
